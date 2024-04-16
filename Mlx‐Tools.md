@@ -49,4 +49,17 @@ This structure represents a framebuffer that contains multiple frames.
 - `curr` - The current frame index.
 
 ## Functions
-Documentation for each function in the Mlx-Tools module will be provided, detailing function names, descriptions, parameters, return values, and usage examples.
+Documentation for each function in the Mlx-Tools module:
+
+
+- [init_mlxenv](wiki/init_mlxenv)
+- [del_mlxenv](wiki/del_mlxenv)
+- [init_mlxwin](wiki/init_mlxwin)
+- [del_mlxwin](wiki/del_mlxwin)
+- [init_mlximg](wiki/init_mlximg)
+- [del_mlximg](wiki/del_mlximg)
+- [init_mlxfbuf](wiki/init_mlxfbuf)
+- [del_mlxbuf)(wiki/del_mlxbuf)
+- [pixel_to_img](wiki/pixel_to_img)
+- [mlx_bresenham)(wiki/mlx_bresenham)
+- [fast_line](wiki/fast_line)
